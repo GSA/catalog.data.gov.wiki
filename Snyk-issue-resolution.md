@@ -12,9 +12,6 @@ When a report comes through of a security risk on a dependency, the following ap
 
 Once the triage is done, create ticket(s) if appropriate and/or update the `.snyk` file for the relevant repository with the updated issue and ignore notes. The expiration date should follow our triage guidelines: 15 days for critical, 30 days for high, 90 days for medium.
 
-### datagov-deploy specific notes
-When triaging issues with datagov-deploy, the default branch is not the master/production version (as in most other repositories). In order to get Snyk to recognize on the dashboard that a security issue is ignored/mitigated, the changes need to be pushed [as a hotfix](https://github.com/GSA/datagov-deploy/blob/develop/CONTRIBUTING.md#hotfixes) into master.
-
 ## Weekly Review
 
 We review the [Snyk Project Dashboard](https://app.snyk.io/org/data.gov/projects) weekly to make sure no issues have been missed. Any errors should be triaged and mitigations documented/tickets created as necessary.
